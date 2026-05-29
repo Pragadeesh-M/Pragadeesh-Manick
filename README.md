@@ -71,4 +71,4 @@ BPMN 2.0 process models from UQ MBus coursework. Includes:
 
 ---
 
-*Open to full-time roles in Brisbane/Sydney — automation engineering, QA, process analyst, or hybrid technical/BA positions.*
+*Open to full-time roles in Brisbane/(Anyplace in Australia) — Software/automation engineering, QA, process/IT analyst, or hybrid technical/BA positions.*
